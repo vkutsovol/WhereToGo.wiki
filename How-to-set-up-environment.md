@@ -11,7 +11,7 @@ Go to com\luxoft\wheretogo\configuration\HibernateConfiguration.java
 and uncomment two commented lines in method **hibernateProperties()**  
 `//properties.put("h1. ibernate.hbm2ddl.auto", environment.getRequiredProperty("hibernate.hbm2ddl.auto"));
 //properties.put("hibernate.hbm2ddl.import_files", environment.getRequiredProperty("hibernate.hbm2ddl.import_files"));`  
-It will map hibernate beans to ddl - it will create tables in your database.
+It will create tables in your database by hibernate beans.
 3. Run **mvn install**
 4. Deploy war. As a webserver you could use any you want. Currently **Tomcat 7** is used 
  
