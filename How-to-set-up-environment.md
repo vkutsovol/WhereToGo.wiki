@@ -6,7 +6,7 @@ https://dev.mysql.com/downloads/workbench/
 While configuration set for the default login **root** password **root**
 Create Database with name "**wheretogo**"
 2. Pull the webapp from repository (**redesign **branch). I will add you as collaborator. Or you could just download zip
-https://github.com/JoeyZy/WhereToGo/archive/master.zip   
+https://github.com/JoeyZy/WhereToGo/archive/redesign.zip 
 Go to com\luxoft\wheretogo\configuration\HibernateConfiguration.java
 and uncomment two commented lines in method **hibernateProperties()**  
 `//properties.put("h1. ibernate.hbm2ddl.auto", environment.getRequiredProperty("hibernate.hbm2ddl.auto"));
